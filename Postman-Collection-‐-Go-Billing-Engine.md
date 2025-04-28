@@ -20,7 +20,7 @@ Untuk memulai, kamu dapat mengimpor **Postman Collection** berikut ke dalam Post
 
 Kamu dapat mengunduh **Postman Collection** dari link di bawah ini:
 
-- **[Download Postman Collection](https://github.com/frammawiliansyah/go-billing-engine/blob/main/postman_collection.json)**
+- **[Download Postman Collection](https://github.com/frammawiliansyah/go-billing-engine/blob/master/documents/go-billing-engine.postman_collection.json)**
 
 **Catatan**: Pastikan untuk mengganti URL di atas dengan **URL yang sesuai di repositori kamu** jika sudah di-upload ke dalam repository.
 
